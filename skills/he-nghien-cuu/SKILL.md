@@ -69,4 +69,4 @@ Khi đối tượng là một doanh nghiệp cụ thể và Sao cần báo cáo 
 
 ## Kho kiến thức
 
-Đọc `kien-thuc/01-he-nghien-cuu-va-radar-y-tuong.md` trong repo `nguyensaovecom/skill-nghien-cuu-ads-giao-dien`; không được thì tìm Google Doc "Nghiên cứu 01 · Hệ nghiên cứu và radar ý tưởng" trong thư mục Nghiên cứu trên Drive. Cập nhật kiến thức mới cùng lúc vào skill, repo GitHub và Google Doc.
+Đọc `kien-thuc/01-he-nghien-cuu-va-radar-y-tuong.md` trong repo `nguyensaovecom/skill-nghien-cuu-ads-giao-dien`; không được thì tìm Google Doc "Nghiên cứu 01 · Hệ nghiên cứu và radar ý tưởng" trong thư mục Nghiên cứu trên Drive. Cập nhật kiến thức: theo `sao-home/docs/cap-nhat-skill.md` (sửa trong repo GitHub, không cập nhật thẻ skill trên claude.ai hay Google Doc).

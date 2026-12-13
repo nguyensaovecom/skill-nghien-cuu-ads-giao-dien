@@ -75,4 +75,4 @@ Kiểu chữ có tên, khoảng cách đúng thang, bo góc lồng nhau đúng; 
 
 ## Kho kiến thức
 
-Đọc `kien-thuc/01-he-thiet-ke-giao-dien.md` trong repo `nguyensaovecom/skill-nghien-cuu-ads-giao-dien`; không được thì tìm Google Doc "Thiết kế giao diện 01 · Hệ thiết kế giao diện" trong thư mục Thiết kế giao diện trên Drive. Cập nhật kiến thức mới cùng lúc vào skill, repo GitHub và Google Doc.
+Đọc `kien-thuc/01-he-thiet-ke-giao-dien.md` trong repo `nguyensaovecom/skill-nghien-cuu-ads-giao-dien`; không được thì tìm Google Doc "Thiết kế giao diện 01 · Hệ thiết kế giao diện" trong thư mục Thiết kế giao diện trên Drive. Cập nhật kiến thức: theo `sao-home/docs/cap-nhat-skill.md` (sửa trong repo GitHub, không cập nhật thẻ skill trên claude.ai hay Google Doc).
