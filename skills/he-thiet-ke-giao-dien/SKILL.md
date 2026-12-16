@@ -5,6 +5,8 @@ description: "Hệ thiết kế giao diện chung cho mọi web và app Sao làm
 
 # Hệ thiết kế giao diện
 
+> **Thuộc bộ 5 skill lõi.** Khi build app hoặc hệ thống có giao diện, skill này nạp cùng `kien-truc-he-thong-van-hanh`, `build-app-van-hanh`, `do-luong-hanh-vi` (Hubdata) và `bao-mat-stress-test`. Xem `sao-home/docs/dieu-phoi.md`.
+
 Áp dụng cho mọi giao diện, không riêng Haravan. Nguồn: luật thị giác của ai-design-skills, nguyên tắc thiết kế và thư viện của Astryx, hiệu ứng 3D của ThreeUI.
 
 ## Thứ tự ưu tiên

@@ -5,7 +5,7 @@ description: "Hệ chuyên môn Ads của Sao: audit tài khoản quảng cáo t
 
 # Hệ chuyên môn Ads
 
-Ba lớp: audit và tối ưu; tracking; phân hệ Ads trong app. Khi làm tracking hoặc phân hệ trong app, chạy cùng bộ ba skill lõi `kien-truc-he-thong-van-hanh`, `build-app-van-hanh`, `do-luong-hanh-vi`. Nếu đã cài Claude Ads trong Claude Code thì dùng `/ads` và 33 skill của nó cho phần audit, theo luật dưới đây.
+Ba lớp: audit và tối ưu; tracking; phân hệ Ads trong app. Khi làm tracking hoặc phân hệ trong app, chạy cùng bộ 5 skill lõi `kien-truc-he-thong-van-hanh`, `build-app-van-hanh`, `do-luong-hanh-vi`. Nếu đã cài Claude Ads trong Claude Code thì dùng `/ads` và 33 skill của nó cho phần audit, theo luật dưới đây.
 
 ## Thứ tự làm việc
 

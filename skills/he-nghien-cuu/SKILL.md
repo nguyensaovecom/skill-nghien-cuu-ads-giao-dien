@@ -48,7 +48,7 @@ Nhiệm vụ tự chạy "Radar ý tưởng sản phẩm" lúc 5 giờ 41 sáng 
 
 Bảng chấm ý tưởng, mỗi tiêu chí 1 tới 5: bằng chứng nỗi đau; sẵn lòng trả tiền; hợp tài sản của Sao gồm NEC, BD Outsource, GrowthOps, OMB, Haravan; build được bản đầu trong 2 tuần trên Cloudflare; mức cạnh tranh ở Việt Nam; thời điểm. Không đủ bằng chứng thì nói thẳng, không bịa cho đủ số.
 
-Ý tưởng Sao chọn làm thì chuyển sang `brief-app` rồi bộ ba skill lõi.
+Ý tưởng Sao chọn làm thì chuyển sang `brief-app` rồi bộ 5 skill lõi.
 
 ## Nối với phân tích doanh nghiệp và phương án bán hàng
 
